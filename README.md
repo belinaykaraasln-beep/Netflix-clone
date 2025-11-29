@@ -2,7 +2,7 @@
 ## Kurulum
 
 1. Repo’yu klonlayın:
-git clone https://github.com/kullanici-adiniz/Netflix-clone.git
+git clone https://github.com/belinaykaraasln-beep/Netflix-clone.git
 
 2. Proje dizinine gidin:
 cd Netflix-clone
